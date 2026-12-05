@@ -1,0 +1,21 @@
+# WeChat DevTools private configuration
+project.private.config.json
+
+# Dependencies
+node_modules/
+miniprogram_npm/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary output
+*.log
+dist/
+
+# Local environment files
+.env
+.env.*
+!.env.example
